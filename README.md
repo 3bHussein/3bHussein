@@ -70,6 +70,22 @@
 
 </details>
 
+## Currently building
+
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **ProgressXX-Web** | Mobile-first bilingual fitness, nutrition and habit tracking; under active development. | [Source](https://github.com/3bHussein/ProgressXX-Web) · [App](https://3bhussein.github.io/ProgressXX-Web/) · [Roadmap](https://github.com/3bHussein/ProgressXX-Web/blob/main/ROADMAP.md) |
+| **JARVIS OS** | Bilingual personal AI workspace with a planner, journal and optional local AI; personal preview. | [Source](https://github.com/3bHussein/JARVIS-OS) · [Roadmap](https://github.com/3bHussein/JARVIS-OS/blob/main/docs/ROADMAP.md) |
+
+## Collaborate
+
+Feedback, reproducible bug reports and documentation improvements are welcome. Please avoid sharing credentials, personal records or private exports in public issues.
+
+- [ProgressXX issues](https://github.com/3bHussein/ProgressXX-Web/issues)
+- [JARVIS OS issues](https://github.com/3bHussein/JARVIS-OS/issues)
+
+If a project is useful to you, consider starring its repository to follow its development.
+
 <a id="tech-stack"></a>
 
 ## 🛠️ Tech Stack
